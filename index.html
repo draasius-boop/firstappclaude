@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake – Nokia 3310</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="phone">
+    <div id="screen">
+      <div id="score-bar">SCORE: <span id="score">0</span></div>
+      <canvas id="canvas"></canvas>
+      <div id="overlay" class="hidden">
+        <p id="overlay-title">GAME OVER</p>
+        <p id="overlay-score"></p>
+        <button id="btn-play">PLAY AGAIN</button>
+        <p class="hint">or press Enter</p>
+      </div>
+      <div id="pause-banner" class="hidden">— PAUSED —</div>
+    </div>
+    <p class="controls-hint">Arrow keys · Space = pause · Enter = new game</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
